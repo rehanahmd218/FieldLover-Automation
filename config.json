@@ -1,0 +1,13 @@
+{
+	"Login_Email": "[EMAIL_ADDRESS]",
+	"Login_Password": "[PASSWORD]",
+	"Search_Keyword": "",
+	"Start_Date": "2024-12-09",
+	"End_Date": "2025-12-09",
+	"Message": "Hello How are You? Hope so you have a good day!",
+	"Time_To_Wait_After_Each_Msg": 3,
+	"Time_To_Wait_After_Each_Page": 300,
+	"Sender_Email": "[EMAIL_ADDRESS]",
+	"Sender_Password": "[PASSWORD]",
+	"Reciver_Email": "[EMAIL_ADDRESS]"
+}
