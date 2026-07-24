@@ -4,7 +4,11 @@
 FieldLover Automation Bot is a sophisticated, Python-based automation tool built with Selenium. It is designed to automatically log into the [FieldLover](https://fieldlover.com) platform, search for specific fields or browse all available rentals, and automatically dispatch booking inquiries or messages. The bot intelligently skips already contacted fields, includes custom delays to mimic human behavior, and sends status updates via email, ensuring a seamless and hands-free outreach process.
 
 ## 🎥 Video Demo
-*(Upload your video demo here)*
+
+
+https://github.com/user-attachments/assets/521a812f-1ebc-4e76-bfa0-7cb20f706a60
+
+
 
 ## ✨ Key Features
 - **🔐 Automated Authentication**: Automatically logs securely into the FieldLover platform.
